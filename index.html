@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+   <div class="navbar flex flex-row items-center justify-between px-5 bg-white p-5 border-b sticky top-0 w-full shadow-lg">
+  <!-- Logo -->
+            <div>
+                <h1 class="text-3xl md:text-4xl font-semibold text-yellow-500">foode</h1>
+            </div>
+
+            <!-- Nav links -->
+            <div id="nav-links" class="nav-links hidden md:flex">
+                <ul class="flex flex-col md:flex-row gap-6 md:gap-8 bg-white md:bg-transparent absolute md:static top-16 left-0 w-full md:w-auto p-5 md:p-0 shadow-md md:shadow-none">
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="/index.html">Home</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./menu.html">Menu</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./Service.html">Service</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./about.html">About us</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Icons -->
+            <div class="flex flex-row items-center gap-4">
+                <!-- Toggle button (mobile) -->
+                <button id="menu-btn" class="md:hidden text-2xl">
+                <i class="fa-solid fa-bars"></i>
+                </button>
+
+                <!-- Cart -->
+                <div class="relative">
+                <a href="./cart.html"><i class="fa-solid fa-cart-shopping text-2xl"></i></a>
+                <p id="cartItem" class="text-xs absolute -top-2 -right-2 bg-red-500 px-1.5 rounded-full text-white">0</p>
+                </div>
+            </div>
+    </div>
+
+            <script>
+            const menuBtn = document.getElementById("menu-btn");
+            const navLinks = document.getElementById("nav-links");
+
+            menuBtn.addEventListener("click", () => {
+                navLinks.classList.toggle("hidden");
+            });
+            </script>
+
+    <div class="homeContainer bg-slate-100 ">
+        <div class="first-page grid gap-5 md:grid-cols-3 items-center  py-10">
+            <div class="mt-20 ml-10">
+                <P class="font-extrabold text-h text-5xl md:text-6xl lg:text-7xl">Enjoy Your <br> Delicious <span class="text-yellow-500">foode</span></P>
+                <p class="text-gray-400 mt-3 text-xl">We will fill your tummy with delicious foode with fast delvery</p>
+            </div>
+            <div class="grid col-span-2"><img class="lg:w-4/5 " src="./images/delivery-boy.png"></div>
+        </div>
+        <div class="our-service flex flex-col items-center my-10 py-20">
+            <div class="flex flex-col items-center py-5">
+                <p class="text-yellow-500 font-semibold text-lg">Our Service</p>
+                <h1 class="text-5xl font-bold">How Does It Works?</h1>
+            </div>
+            <div class="grid md:grid-cols-3 grid-cols-1 items-center gap-10 my-10 p-5">
+                <div class="flex flex-col items-center">
+                    <img class="w-20" src="images/easy-to-order.png" alt="png">
+                    <h1 class="font-bold text-xl">Easy To Order</h1>
+                    <p class="text-gray-400">You only need a few steps in ordering foode</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img class="w-20" src="images/fast-delivery.png" alt="png">
+                    <h1 class="font-bold text-xl">Fast Delivery</h1>
+                    <p class="text-gray-400">Delivery that is always ontime even faster</p>
+                </div>
+                <div class="flex flex-col items-center">
+                    <img class="w-20" src="images/best-quality.png" alt="png">
+                    <h1 class="font-bold text-xl">Best Quality</h1>
+                    <p class="text-gray-400">Not only for us in quality is also number one</p>
+                </div>
+            </div>
+        </div>
+        <div class="our-menu flex flex-col items-center my-10 py-20">
+            <div class="menu-header flex flex-col items-center py-5">
+                <p class="text-yellow-500 font-semibold text-lg">Our Menu</p>
+                <h1 class="text-5xl font-bold">The Most Popular</h1>
+            </div>
+            <div class="card-container px-14 grid md:grid-cols-3  grid-cols-1  lg:grid-cols-4 xl:grid-cols-5 items-center gap-5 my-10 ">
+                
+                
+            </div>
+        </div>
+        <div class="reviews grid gap-5 md:grid-cols-2 px-10 items-center py-10">
+            <div>
+                <img src="images/delivery-boy-with-phone.png" alt="png">
+            </div>
+            <div class="py-16">
+                <div class="flex flex-col py-10">
+                <p class="text-yellow-500 font-semibold text-lg">Our Reviews</p>
+                <h1 class="text-5xl font-bold">What They Say</h1>
+                </div>
+                <div>
+                    <div class="review-card py-5">
+                        <div class="flex flex-row gap-7 items-center">
+                            <img class="rounded-full h-20 w-20" src="./images/profile1.jpeg" alt="jpeg">
+                            <div>
+                                <p class="font-bold text-lg">Guy Hawkins</p>
+                                <div class="stars">
+                                    <i class="fa-solid fa-star text-yellow-500"></i>
+                                    <i class="fa-solid fa-star text-yellow-500"></i>
+                                    <i class="fa-solid fa-star text-yellow-500"></i>
+                                    <i class="fa-solid fa-star text-yellow-500"></i>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="my-5 py-5 mr-32">
+                            <p class="text-gray-400">
+                                foode is the best. besides the many delicious meals, the Service is 
+                                also very good ,espacially very fast delivery. i highly recommend 
+                                foode to you
+                            </p>
+                        </div>
+                        <div class="flex justify-between gap-4 my-10">
+                            <!-- Prev -->
+                            <button class="p-3 rounded-full bg-gray-200 hover:bg-yellow-500 hover:text-white transition">
+                                <i class="fa-solid fa-arrow-left-long"></i>
+                            </button>
+
+                            <!-- Next -->
+                            <button class="p-3 rounded-full bg-gray-200 hover:bg-yellow-500 hover:text-white transition">
+                                <i class="fa-solid fa-arrow-right-long"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="get-a-app bg-yellow-300 rounded-3xl grid gap-5 md:grid-cols-2 items-center px-10 m-16">
+            <div>
+                <img class="p-16" src="./images/mobile-app.png" alt="png">
+            </div>
+            
+            <div class="flex flex-col p-20">
+                <p class="text-yellow-500 font-semibold text-lg my-2">Our Application</p>
+                <h1 class="text-5xl font-bold my-2">Simple Way To Order Your Food</h1>
+                <p class="my-10 text-gray-500">Discover food wherever and whenever and get your food delivery quickly</p>
+                <button class="addButton py-2 px-5 bg-yellow-500 my-2 rounded-xl w-fit">Get The App</button>
+            </div>
+            
+        </div>
+        
+        <div class="our-subscribe flex flex-col p-20 items-center mt-28">
+                <p class="text-yellow-500 font-semibold text-lg my-2">Our Subscribe</p>
+                <h1 class="text-5xl font-bold my-2">Subscribe To Our newsletter</h1>
+                <p class="my-10 text-gray-500">We recommend you to subscribe our newsletter, drop your email below to get daily update about us</p>
+                <div class="flex items-center rounded-xl py-2 bg-white w-full max-w-md">
+                    <input 
+                        type="email" 
+                        placeholder="Enter your email" 
+                        class="flex-1 px-4 py-3 rounded-l-xl outline-none"
+                    >
+                    <button 
+                        class="addButton py-3 px-6 bg-yellow-500 text-white mx-3 font-medium rounded-xl hover:bg-yellow-600 transition"
+                    >
+                        Subscribe
+                    </button>
+                </div>
+
+        </div>
+
+    </div>
+   <div id="customAlert" class="fixed top-10 left-1/2 -translate-x-1/2 hidden z-50"></div>
+
+    <footer class="bg-yellow-200 p-8 grid grid-cols-3 gap-10">
+        <div>
+             <p class="text-yellow-500 font-bold text-lg my-2">foode</p>
+             <p class="py-6 text-gray-500">We will fill your tummy with delicious food with fast delivery</p>
+             <div class="my-3 flex flex-row gap-5">
+                <a href="https://x.com/"><i class="fa-brands fa-x-twitter p-3 rounded-2xl bg-white"></i></a>
+                <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram p-3 rounded-2xl bg-white"></i></a>
+                <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook  p-3 rounded-2xl bg-white"></i></a>
+                <a href="https://www.google.com/"><i class="fa-brands fa-google-plus-g p-3 rounded-2xl bg-white"></i></i></a>
+             </div>
+        </div>
+        <div>
+            <h3 class="font-bold text-lg my-2">Company</h3>
+            <p class="my-5 text-gray-500">why foode</p>
+            <p></p>
+        </div>
+        <div>
+           <h3 class="font-bold text-lg my-2">Support</h3>
+           <p class="my-5 text-gray-500">Account</p>
+           <p class="my-5 text-gray-500">support center</p>
+           <p class="my-5 text-gray-500">Feedback</p> 
+        </div>
+    </footer>
+    <script src="./javascript/main.js">
+        
+    </script>
+    <script>
+        read();
+    </script>
+    
+</body>
+</html>

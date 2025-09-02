@@ -1,0 +1,29 @@
+/* .shopping-cart{
+    background-color: rgba(255, 255, 0, 0.811);
+    position: fixed;
+    inset: 0 0 0 auto;
+    width: 25rem;
+    padding-block: 1rem;
+     display: flex;
+     flex-direction: column;
+     justify-content: center;
+     align-items: center;
+}
+.total-cart h4{
+display: inline-block;
+font-size: 1.3rem;
+font-weight: 400;
+} */
+ @keyframes fadeSlide {
+  0% {
+    opacity: 0;
+    transform: translateY(-15px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.animate-fade-slide {
+  animation: fadeSlide 0.4s ease-out forwards;
+}

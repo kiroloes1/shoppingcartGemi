@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Foode - Contact</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="bg-slate-100">
+
+  <!-- Navbar -->
+  <div class="navbar flex flex-row items-center justify-between px-5 bg-white p-5 border-b sticky top-0 w-full shadow-lg">
+    <!-- Logo -->
+    <div>
+      <h1 class="text-3xl md:text-4xl font-semibold text-yellow-500">foode</h1>
+    </div>
+
+    <!-- Nav links -->
+    <div id="nav-links" class="nav-links hidden md:flex">
+                <ul class="flex flex-col md:flex-row gap-6 md:gap-8 bg-white md:bg-transparent absolute md:static top-16 left-0 w-full md:w-auto p-5 md:p-0 shadow-md md:shadow-none">
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="/index.html">Home</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./menu.html">Menu</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./Service.html">Service</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./about.html">About us</a></li>
+                <li><a class="p-2 hover:bg-slate-200 rounded-md block" href="./contact.html">Contact</a></li>
+                </ul>
+    </div>
+
+    <!-- Icons -->
+    <div class="flex flex-row items-center gap-4">
+      <!-- Toggle button (mobile) -->
+      <button id="menu-btn" class="md:hidden text-2xl">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+
+      <!-- Cart -->
+      <div class="relative">
+        <a href="./cart.html"><i class="fa-solid fa-cart-shopping text-2xl"></i></a>
+        <p id="cartItem" class="text-xs absolute -top-2 -right-2 bg-red-500 px-1.5 rounded-full text-white">0</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact flex flex-col items-center my-16 px-6 md:px-20">
+    <div class="text-center mb-10">
+      <p class="text-yellow-500 font-semibold text-lg">Get In Touch</p>
+      <h1 class="text-5xl font-bold">Contact Us</h1>
+      <p class="text-gray-500 mt-3 max-w-xl mx-auto">
+        Have questions or need help? Feel free to reach out to us via phone, email, or the form below.
+      </p>
+    </div>
+
+    <div class="grid md:grid-cols-2 gap-12 w-full">
+      <!-- Contact Info -->
+      <div class="flex flex-col gap-6">
+        <div class="flex items-center gap-4 bg-white p-5 rounded-2xl shadow">
+          <i class="fa-solid fa-phone text-yellow-500 text-2xl"></i>
+          <div>
+            <h3 class="font-bold text-lg">Phone</h3>
+            <p class="text-gray-500">+20 127 085 7659</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-5 rounded-2xl shadow">
+          <i class="fa-solid fa-envelope text-yellow-500 text-2xl"></i>
+          <div>
+            <h3 class="font-bold text-lg">Email</h3>
+            <p class="text-gray-500">support@foode.com</p>
+          </div>
+        </div>
+        <div class="flex items-center gap-4 bg-white p-5 rounded-2xl shadow">
+          <i class="fa-solid fa-location-dot text-yellow-500 text-2xl"></i>
+          <div>
+            <h3 class="font-bold text-lg">Location</h3>
+            <p class="text-gray-500">123 Food Street, Cairo, Egypt</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Contact Form -->
+      <form class="bg-white p-8 rounded-2xl shadow flex flex-col gap-6">
+        <div>
+          <label class="block mb-2 font-medium">Name</label>
+          <input type="text" placeholder="Enter your name" class="w-full border rounded-lg px-4 py-3 outline-none focus:border-yellow-500">
+        </div>
+        <div>
+          <label class="block mb-2 font-medium">Email</label>
+          <input type="email" placeholder="Enter your email" class="w-full border rounded-lg px-4 py-3 outline-none focus:border-yellow-500">
+        </div>
+        <div>
+          <label class="block mb-2 font-medium">Message</label>
+          <textarea rows="5" placeholder="Write your message..." class="w-full border rounded-lg px-4 py-3 outline-none focus:border-yellow-500"></textarea>
+        </div>
+        <button type="submit" class="bg-yellow-500 text-white font-semibold py-3 rounded-xl hover:bg-yellow-600 transition">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-yellow-200 p-8 grid grid-cols-1 md:grid-cols-3 gap-10">
+    <div>
+      <p class="text-yellow-500 font-bold text-lg my-2">foode</p>
+      <p class="py-6 text-gray-500">We will fill your tummy with delicious food with fast delivery</p>
+      <div class="my-3 flex flex-row gap-5">
+        <a href="https://x.com/"><i class="fa-brands fa-x-twitter p-3 rounded-2xl bg-white"></i></a>
+        <a href="https://www.instagram.com/"><i class="fa-brands fa-instagram p-3 rounded-2xl bg-white"></i></a>
+        <a href="https://www.facebook.com/"><i class="fa-brands fa-facebook p-3 rounded-2xl bg-white"></i></a>
+        <a href="https://www.google.com/"><i class="fa-brands fa-google-plus-g p-3 rounded-2xl bg-white"></i></a>
+      </div>
+    </div>
+    <div>
+      <h3 class="font-bold text-lg my-2">Company</h3>
+      <p class="my-5 text-gray-500">Why foode</p>
+      <p class="my-5 text-gray-500">Careers</p>
+      <p class="my-5 text-gray-500">Partners</p>
+    </div>
+    <div>
+      <h3 class="font-bold text-lg my-2">Support</h3>
+      <p class="my-5 text-gray-500">Account</p>
+      <p class="my-5 text-gray-500">Support Center</p>
+      <p class="my-5 text-gray-500">Feedback</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuBtn = document.getElementById("menu-btn");
+    const navLinks = document.getElementById("nav-links");
+
+    menuBtn.addEventListener("click", () => {
+      navLinks.classList.toggle("hidden");
+    });
+  </script>
+</body>
+</html>
